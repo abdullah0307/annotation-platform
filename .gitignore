@@ -1,0 +1,13 @@
+# Local data: the database, uploaded files and the session key must never be committed
+data/
+*.db
+*.db-journal
+secret.key
+.env
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
